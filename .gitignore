@@ -1,0 +1,4 @@
+.DS_Store
+ssh/.ssh/id_*
+ssh/.ssh/known_hosts
+ssh/.ssh/known_hosts.old
